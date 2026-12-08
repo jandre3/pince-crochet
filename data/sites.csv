@@ -1,0 +1,74 @@
+﻿id;lieu;edifice;province;type;periode;datation;latitude;longitude;commentaire;bibliographie
+1;Aix en Provence;Portique ?;Narbonnaise;;50;50-100 ap. J.-C.;43.528819;5.447192;mortaise coudée restituée;Gros, Varène 2001, p. 11-12.
+2;Le Donon (Alsace);Temple du Donon;Belgique;temple;;;48.512921;7.165208;;"Zugmeyer, Badie 2012. ; Zugmeyer, Badie 2012, p. 115."
+3;Amarynthos;Sanctuaire d'Artémis, édifice 4;Achaïe;autre;-150;2e s. av. J.-C.;38.386943;23.909185;;
+4;Ambrussum;Pont;Narbonnaise;autre;;;43.717236;4.151932;;"Communication personelle à M. Fincker. ; Fincker 1986."
+5;Arles;Amphithéâtre;Narbonnaise;spectacle;50;fin 1er s. ap. J.-C.;43.678;4.630942;;"Badie, Zugmeyer 2010, fig. 3 et 4. ; Badie, Zugmeyer 2010, fig. 3. ; Fincker 1986, passim ; Zugmeyer et al. 2011, p. 604 et fig. 3 ; Zugmeyer 2014, p. 143 et fig. 6."
+6;Arles;Théâtre;Narbonnaise;spectacle;-30;20-10 av. J.-C.;43.676533;4.629858;;Fincker1986, p. 333, fig. 5.
+7;Arles;Bâtiment sous l'église des prêcheurs;Narbonnaise;autre;-100;55 av. J.-C.;43.67886;4.626115;la datation est incertaine, l'usage systématique de la pince à crochet est un des arguments avancés pour descendre la date de construction à l'époque protoaugustéenne, voir Heijmans, Sintès 1994, p. 137. La datation n'est toujour pas assurée, en 2011 du moins, voir Heijmans, Genot 2011, p. 251, n. 15.;"Heijmans, Sintès 1994, p. 137 ; Tréziny 2006, p. 165-166."
+8;Augsburg;;Rhétie;;;;48.369833;10.898533;;Aumüller 2000, p. 193.
+9;Augst;Théâtre;Germanie supérieure;spectacle;;;47.53329;7.722188;;Communication orale de Th. Hufschmidt.
+10;Avenches;Théâtre;Germanie supérieure;spectacle;100;début 2e s. ap. J.-C.;46.880224;7.048864;;Hufschmidt, Terrapon 2012, p. 274-275.
+11;Avenches;Mausolée d'en Chaplix N.;Germanie supérieure;funéraire;15;env. 30 apr. J.-C.;46.895466;7.055572;;Flutsch, Hauser 2012, p. 140-143 et 168 et nombreuses planches.
+12;Avenches;Mausolée d'en Chaplix S.;Germanie supérieure;funéraire;15;env. 30 apr. J.-C.;46.895321;7.055397;;Flutsch, Hauser, p. 140-143 et 168 et nombreuses planches.
+13;Barzan;Temple rond;Aquitaine;temple;150;milieu 2e s. ap. J.-C.;45.535459;-0.879353;;Aupert 2010, p. 183, 254 et fig.339.
+14;Bordeaux;;Aquitaine;;;;44.845449;-0.576151;blocs au musée d'Aquitaine;PPT d'une communication orale de S. Zugmeyer et A. Badie, ENS 2009.
+16;Brescia;Monument funéraire, via Mantova;Italie;funéraire;50;40-50 apr. J.-C.;45.533669;10.235077;Mesures de la mortaise d'après dessin du bloc n° 25, pl. XXVII. Toutes les mortaises n'ont cependant pas de retour vertical, donc ne peuvent pas être expliquées comme pinces à crochet (par exemple pl. 23). Ou alors n'ont pas pu être documentés?;Manasse, 1990.
+17;Nyon;Forum de la colonie Iulia Equestris;Germanie supérieure;autre;100;Haut empire;46.381189;6.239974;Bloc n°3. Les blocs proviennent probablement du forum de Nyon.;"Genequand, Aliquot 2014, p. 133, fig. 13 ; Ruffieux et al. 2015, p. 29, fig. 17."
+18;Cars (Corrèze);Monument funéraire;Aquitaine;funéraire;200;fin 2e- début 3e s. apr. J.-C.;45.216113;1.59813;Bloc n° 1000, deux mortaises sur la même face. Mesures de la mortaise d'après dessin du bloc;Paillet, Tardy 2006, p. 452 et fig. 5.
+19;Chassenon (Charente);Temple octogonal;Aquitaine;temple;50;2e moitié du 1e s. ap. J.-C.;45.849125;0.767398;;Aupert 2006, p. 140-141 et fig. 15-16
+20;Cordoue;Muraille;Bétique;autre;100;160-150 av. J.-C.;37.887746;-4.780366;Mortaise coudée sur une refection plus tardive ?;Courault 2015, p. 44, n. 27.
+21;Drevant (Cher);Théâtre;Aquitaine;spectacle;;;46.693213;2.522652;;Aupert, Tardy 2010, p. 423.
+22;Faimingen;Tempelbezirk;Rhétie;temple;;;48.561707;10.409068;;"Eingartner 1993, p. 92-93, fig. 14. ; Eingartner 1993, p. 92-93, fig. 15."
+23;Faverolles;Mausolée;Germanie supérieure;funéraire;;;47.947503;5.209985;;Zugmeyer, Badie 2012, p. 115.
+24;Fréjus;Amphithéâtre;Narbonnaise;spectacle;100;env. 100 apr. J.-C.;43.434517;6.72869;;Pasqualini et al. 2010, p. 108-109.
+25;Fréjus, les Horts;Monument aux Tritons;Narbonnaise;autre;-30;augustéen;43.426308;6.762195;;Gébara, Morhange 2010, 126-129.
+26;Genainville;Théâtre des Vaux-de-Celle;Lyonnaise;spectacle;150;milieu du 2e s. apr. J.-C.;49.119795;1.772003;L'identification ne nous semble pas assurée.;Aupert, Tardy 2010, p. 423 en se référant à Mitard 1993, p. 55 fig. 19-20, qui n'identifie pas l'utilisation d'un tel outil.
+27;Glanum;Temple Géminé;Narbonnaise;temple;-30;20-10 av. J.-C.;43.773189;4.832735;;Gros, Varène 2001, p. 11, n. 28.
+28;Glanum;Monument devant le portique ouest du forum;Narbonnaise;autre;150;2e moitié du 2e s. ap. J.-C.;43.773658;4.833288;;Roth-Congès 1992, p. 36.
+29;Glanum;Monument de C. Marcius Paeto;Narbonnaise;funéraire;50;époque impériale ?;43.773576;4.832802;;Roth-Congès 1992, p. 45, n. 77.
+30;Großsorheim;Monument funéraire am Stättbach;Rhétie;funéraire;150;milieu /3e quart du 2e s. ap. J.-C.;48.792163;10.64066;Mesures de la mortaise d'après dessin du bloc Kat. 3. Blocs N° inv. R1, R3, R4, R484 (2005). L'auteur n'est pas certain de l'identification comme mortaises de pince à crochet. Mais pour les deux blocs de geison, leur situation sur le lit de pose et la présence d'une mortaise pour agrafe, certes similaire mais sur le lit de pose, assure selon moi cette identification.;Pichler 2017.
+31;Köln;Monument de Poblicius;Germanie inférieure;funéraire;15;40 apr. J.-C.;50.9397;6.956181;;Precht 1975, p. 24.
+32;Langres;Enclos funéraire monumental;Germanie supérieure;funéraire;100;début 2e s. apr. J.-C.;47.862342;5.332119;Dim. du bloc 8-1.;Maligorne et al. 2019, p. 16 et fig. 13.
+33;Lutèce;Fontaine monumentale des thermes;Lyonnaise;autre;100;100-150 apr. J.-C.;48.850903;2.34312;;Bouet, Saragoza 2007, p. 8-9 et fig. 7 et 8.
+34;Luxé;Bloc  remployé comme sarcophage;Aquitaine;;;;45.892692;0.116504;Bloc 1514.1. Il me semble très douteux qu'il s'agisse vraiment d'une mortaise pour pince à crochet, puisque le dessin ne montre pas de partie coudée. Dim. Du bloc d'après dessin;Vallet et al. 2014, p. 326, fig. 10.
+35;Lyon;Amphithéâtre des Trois Gaules;Lyonnaise;spectacle;15;époque tibérienne;45.770586;4.830581;Le bloc pourrait aussi provenir des réfections de l'époque hadrienne.;"PPT d'une communication orale de S. Zugmeyer et A. Badie, ENS 2009. ; Zugmeyer, Badie 2012, p. 112, n. 11."
+36;Mainz;Porta Praetoria;Germanie supérieure;porte;300;360/370 apr. J.-C.;49.996285;8.263689;Blocs B1, B4 et B30, mêmes dimmensions de la mortaise.;Büsing 1982, p. 6-9, 66, 68 Taf. 2, n° B1, B4, B30.
+37;Mainz;Monument funéraire;Germanie supérieure;funéraire;150;2e - 3e s. apr. J.-C.;50.003196;8.265501;Landesmuseum Mainz, Inv. 1100-1103;Selzer 1988, p. 184, n° 139.
+38;Mirebeau-sur-Bèze, la Combotte;Pont d'un aqueduc;Germanie supérieure;aqueduc;50;40-90 apr. J.-C.;47.399513;5.316615;Mesures de la mortaise d'après dessin, appartenance des blocs à l'aqueduc pas certaine mais très probable;Joan et al. 2016, p. 162
+39;Nîmes;Maison carrée;Narbonnaise;temple;-30;1-10 apr. J.-C.;43.838253;4.356153;Mesures de la mortaise d'après fig. 16.;Amy,Gros 1979, p. 39-40 et fig. 16.
+40;Nîmes;Aqueduc, Pont Rou;Narbonnaise;aqueduc;50;40-50 apr. J.-C.;43.9553;4.5307;;"Communication personnelle de J.-L. Paillet à M. Fincker. ; Fincker 1986"
+41;Nîmes;"""Temple de Diane""";Narbonnaise;temple;-30;augustéen;43.8398;4.3496;Coordonnées approximatives (à vérifier). Dimensions données par Aumüller. Mortaises non mentionnées par Naumann 1937, mais bien visibles sur le Taf. 8.;Aumüller 2000, p. 102, n. 18.
+42;Nîmes;Amphithéâtre;Narbonnaise;spectacle;100;100-130 apr. J.-C.;43.834914;4.359582;;"Zugmeyer 2014, p. 143 et fig. 6 ; Pellé 2018, p. 39."
+43;Nîmes;Porte de France;Narbonnaise;porte;-30;époque augustéenne;43.832696;4.357791;;Varène 2002, p. 221.
+44;Nîmes;Aqueduc, Pont du Gard;Narbonnaise;aqueduc;50;40-50 apr. J.-C.;43.947512;4.534896;;Paillet 2005, p. 58, 53 et 65.
+45;Nîmes;Rempart du castrum de l'amphithéâtre;Narbonnaise;;;Remploi au Haut Moyen-Âge;43.833956;4.358376;Bloc BG. Monument d'origine des blocs inconnu, peut-être un stade ou un cirque;Pellé 2015, p. 128, 130, 132 et fig. 4.
+46;Orange;Arc;Narbonnaise;porte;15;période augustéenne ou tibérienne;44.142158;4.804798;2 mortaises par face sur certains blocs.;"Amy et al. 1962, p. 71-72 et pl. 33 ; Fincker 1986, p. 332 et fig. 3."
+47;Orange;Théâtre;Narbonnaise;spectacle;15;fin époque augustéenne;44.135823;4.808858;;"Badie, Zugmeyer 2010, p. 882, 884 et fig. 8 ; Zugmeyer, Badie 2012, p. 110-112 et fig. 11-12. ; Badie et al. 2019, p. 39 et fig. 9. ; PPT d'une communication orale de S. Zugmeyer et A. Badie, ENS 2009. ; Zugmeyer, Badie 2012, p. 110-112 et fig. 11."
+48;Orange;Mausolée C de Fourches-Vieilles;Narbonnaise;funéraire;-30;augustéen;44.151015;4.805989;Bloc N° inv. : DA10.;"Zugmeyer, Le mausolée C de Fourches-Vieilles à Orange, Mémoire de DEA, Paris IV, 2001 ; Mignon, Zugmeyer 2006, p. 294 et 312-316 ; Zugmeyer, Badie 2012, p. 113 et fig. 14."
+49;Orange;Temple jouxtant le théâtre;Narbonnaise;temple;150;2e s. apr. J.-C.;44.135823;4.808858;;Aumüller 2002
+50;Périgueux;Tour de Vésone;Aquitaine;autre;100;1er-2e s. apr. J.-C.;45.17946;0.714327;Sans trace de mortaise coudée, cette identification nous semble peu assurée.;Aupert, Tardy 2010, p. 423 en se référant Lauffray, J., La tour de Vésone à Périgueux, Gallia Suppl. 49, 1990, p. 48-49 et fig. 18 qui n'identifie pas son utilisation.
+50bis;Périgueux;Blocs remployés dans le mur d'enceinte;Aquitaine;autre;100;fin 1er-2e siècle apr.;45.180676;0.713038;Les blocs proviennent des grands monuments construit au Haut Empire, fin Ier- Iie siècle apr, remployés dans la muraille construite au Bas Empire, IVe siècle. Les encoches de traction ont été taillés lors de la mise en œuvre première des blocs.;Fourdrin 2016, p. 671-672
+51;Périgueux;Chapiteau de pilastre;Aquitaine;;;;45.1846;0.7212;"Coordonnées approximatives (à vérifier). Pfeilerkapitell: Inv.-Nr. 5 (?), im Museumshof auf Inv.-Nr. 4422A aufgestellt; Monumentalinschrift: Inv.-Nr. 4416A.";Aumüller 2002
+52;Perthus;Trophée de Panissars;Narbonnaise;autre;-100;71 av. J.-C.;42.454584;2.857312;;"Castellvi et al. (éd.) 2008, p. 122-124, fig. 109-112. ; Castellvi et al. (éd.) 2008, p. 122-124, fig. 109-112 et 90-91."
+53;Pont-Sainte-Maxence;Façade monumentale en arcade du sanctuaire;Belgique;autre;150;milieu du 2e s. ap. J.-C.;49.304559;2.603842;;Brunet-Gaston, Gaston 2016, p. 783.
+54;Puy de Dôme;Temple de Mercure;Aquitaine;temple;;;45.7718;2.964476;;Gros , Varène 2001, p. 11, n. 28.
+55;Regensburg;Porta Praetoria;Rhétie;porte;150;après 175 ap. J.-C.;49.020089;12.098715;;"Aumüller 2000, passim ; Aumüller 2002, p. 192-195, fig. C6a-2, C44a-b, C111, C112 et C138."
+56;Reims;Edifice à imposte rhodienne?;Belgique;;50;1er s. ap. J.-C. ?;49.253431;4.033083;Bloc 009.;Brunet-Gaston 2008, p. 50 et 52, fig. 3_07B.
+57;Reims;Bloc en remploi dans le rempart;Belgique;;;;49.253431;4.033083;Bloc 271. Bloc de calcaire parallépipédique, ciselure en U. Mesures de la mortaise d'après le dessin.;Brunet-Gaston 2008, p. 76-77, fig. 4_33B.
+58;Remoulins (Gard);Blocs dans le lit du Gardon;Narbonnaise;;;ép. Républicaine / haut empire;43.934349;4.560112;;Bessac, Pey 1982. p. 170-174.
+59;Richborough (Kent);Fort ou amphithéâtre;Bretagne;;;;51.293255;1.332453;utilisation probable d'après une observation de B. Adam;Aumüller 2002, p. 193.
+60;Rome;Temple rond du forum boarium;Italie;temple;-100;2e s. av. J.-C.;41.888773;12.480785;La partie verticale de la mortaise forme un angle légèrement inférieur à 90° avec la partie horizontale. Sur le lit d'attente du bloc situé sous la mortaise en L se trouve une mortaise rectangulaire, il n'est pas clair s'il s'agit d'un trou de louve ou trou permettant de retirer plus facilement le crochet ?;Rakob, Heilmeyer 1973, pl. 17-2 et fig. 9-10.
+61;Rouen;Mausolée;Lyonnaise;funéraire;;;49.439311;1.090697;P. André., V. Mutarelli, Restitution du mausolée antique de Rouen » Le Mausolée antique de Rouen, fouilles de l’espace du palais, Rouen, 1995, p. 22.;Badie, Zugmeyer 2010, p. 881 et n. 15.
+62;Saint-Chamas;Pont Flavien;Narbonnaise;autre;;;43.541367;5.043;;"Roth-Congès 1981, p. 111-112 et pl. XXX.5, non vidi. ; Fincker 1986."
+63;Tarragone;;Tarraconaise;;;;41.117911;1.24236;Observations S. Zugmeyer et de J.-C. Moretti.;Zugmeyer, Badie 2012.
+64;Toulouse;Monument funéraire, autel ? Bloc avec relief d'Amazones;Narbonnaise;funéraire;50;1er s. apr. J.-C.;43.606645;1.440392;Musée St-Raymond inv. T30032, Ra 2b;PPT d'une communication orale de S. Zugmeyer et A. Badie, ENS 2009. Toulouse naisssance d'une ville.
+65;Trier;Porta Nigra;Belgique;porte;150;170-180 apr. J.-C.;49.759701;6.643923;;Meyer-Plath 1969, p. 73, Abb. 38 et 176 ?
+66;Vernègues;Temple;Narbonnaise;temple;-30;25-1 av. J.-C.;43.681912;5.19718;Associé à une pince courante. Usage sur toute les assises conservées. Joints sciés.;"Badie, Zugmeyer 2010 ; Zugmeyer et al. 2011, p. 605-609 et fig. 7-9."
+67;Vieil-Evreux (Eure);Temples du sanctuaire central;Lyonnaise;temple;200;fin 2e - première moitié 3e s. apr. J.-C.;49.002864;1.234521;;Bertaudière et al. 2012, p. 9.
+68;Vienne;Temple de Diane;Narbonnaise;temple;;;45.524722;4.876348;observation de M. Tardy et M. Aupert;Aupert, Tardy 2010, p. 423.
+69;Saintes;;Aquitaine;;;;45.7464;-0.6333;Coordonnées approximatives (à vérifier).;Zugmeyer, Badie 2012, p. 115.
+70;Saint-Lézer;;Aquitaine;;;;43.3697;0.0272;Coordonnées approximatives (à vérifier).;Zugmeyer, Badie 2012, p. 115.
+71;Mandeure;;Germanie supérieure;;;;47.4497;6.8063;Coordonnées approximatives (à vérifier).;Zugmeyer, Badie 2012, p. 115.
+73;Autun;;Lyonnaise;;;;46.9497;4.299;Coordonnées approximatives. Lieu noté « Autain » dans le tableau Excel : Autun ? (à vérifier).;Zugmeyer, Badie 2012, p. 115.
+74;Delphes;Temple d'Apollon;Achaïe;temple;-150;;38.482323;22.5011;;

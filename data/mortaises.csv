@@ -1,0 +1,71 @@
+﻿site_id;ref;position;illustration;L;l;larg;P;p;p2;M;bloc_L;bloc_l;bloc_h;remarque
+1;1;Blocs d'entablement;;;;;;;;;;;;
+3;3 (max);Parpaings d'élévation;oui;;;5;6,5;2,6;3,9;0;;;;
+3;3 (min);Parpaings d'élévation;oui;12;;3,5;5;2;3;0;;;;
+5;5a;Blocs de rein de voute;dessin;20;5;5,5;15,5;9,5;6;20;150;;env. 42;Usage généralisé dans toutes les assises en grand appareil. Dim. d'après le bloc de rein de voûtes des piles 40-41. Il s'agit de deux mortaises obliques sur le même bloc. PPT d'une communication orale de S. Zugmeyer et A. Badie, ENS 2009
+5;5b;Blocs de rein de voute;dessin;22;5;5;13;9;4;22;150;;env. 42;Usage généralisé dans toutes les assises en grand appareil. Dim. d'après le bloc de rein de voûtes des piles 40-41. Il s'agit de deux mortaises obliques sur le même bloc. PPT d'une communication orale de S. Zugmeyer et A. Badie, ENS 2009
+5;5c;Blocs de grand appareil du podium;dessin;11;5-5,5;6,5;16,5;10;6,5;10;;;;Usage généralisé dans toutes les assises en grand appareil. On trouve aussi des mortaises pour pince à crochet sur les sommiers des arcs du premier étage, voir Zugmeyer - Badie 2012, fig. 5.
+6;6;Mur entre la cavea et le bâtiment de scène. Mur extérieur de la cavea.;;17;6-7,5;6;17;10;7;0;;;;
+8;8;Bloc de corniche;;;;;;;;;;;;
+10;10;Fondation de pilastre de l'aditus;photo;8;;5;;5;;;;;;
+11;11;Nombreux blocs (élévation, corniche);oui;17;4;4;14;8;6;20;;;;
+12;12;Nombreux blocs (élévation, corniche);oui;21;5;5;14;8;6;20;;;;
+13;13;Bloc d'élévation de la cella;dessin;20;2,5;5;12,5;4,5;8;;85;67,4;50,5;
+14;14;Corniche d'angle en calcaire;;;;;;;;;;;;
+14;15;Pilastre d'ante en calcaire;;;;;;;;;;;;
+16;16;Frise d'orthostates décorées;dessin;22;6;8;10;4;6;;160;48;97,5;
+17;17;Carreau de courrant en calcaire;dessin;20;4;4;10;6,5;3,5;;136;49;67;
+18;18;Blocs d'élévation;dessin;14;4;4;;;;;96;96;82,5;
+19;19;Montants de la porte;photo;;;;;;;;;;;
+20;20;Divers endroits du mur;;;;;;;;;;;;
+21;21;Blocs du podium de l'orchestra;;;;;;;;;;;;
+22;22a;Architrave;dessin;> 5;3,5;3,5;10;7;3;;> 56;107;39;Bloc n° 2.
+22;22b;Architrave;dessin;17;4;4;10;7;3;;208;60;47;Bloc n° 3.
+22;22c;Corniche;dessin;17;3;3;9;6;3;;> 65;> 70;> 40;Bloc n° 6.
+24;24a;Bloc de fondation;photo;16,5;4,5;4,5;11,5;6;5,5;;55;54;30;Bloc n° 6 (fig. 88), deux faces avec une mortaise coudée.
+24;24b;Bloc de fondation du pilier 3048;photo;;;;;;;9;;;;Bloc du pilier 3048 (fig. 56).
+24;24c;Bloc de corniche;photo;16;;5;12;8;4;;> 81;45;47;Bloc n° 16 (fig. 88).
+24;24d;Bloc de console du mât du velum;dessin;13;;4;10;6;4;;128;78;44;Bloc n°12, (fig. 77) sur le dessin la mortaise n'est pas représentée.
+25;25a;Bloc de corniche en marbre de carrare;dessin;12;4,5;4,5;12,5;8;4,5;;138;94;37,5;Bloc FRE HOR 003, mesures de la mortaise d'après dessin.
+25;25b;Bloc de corniche en marbre de carrare;dessin;12;5;5;11,5;7;4,5;;102;> 65;24,2;Bloc FRE HOR 004, mesures de la mortaise d'après dessin.
+26;26;Assises en grand apapreil;photo;;;;;;;;;;;
+28;28;Base d'un monument;non;;;;;;;;;;;
+29;29;Courronement du socle;non;;;;;;;;;;;
+30;30;Blocs de geison et parpaings d'élévation en calcaire;dessin;12;5;4;8;5;3;;> 106.5;> 110;40;
+31;31;Bloc du podium en grand appareil;dessin;16;6;6;13,5;8;5,5;;;;;
+32;32;Blocs assises 4, 5 et 8 (architrave);oui;19;;4;13;8;5;;164;45;50;
+33;33;Blocs des piédroits de l'exèdre centrale de la façade nord;photo;;;;;;;;;;;
+34;34;?;dessin;22;;10;9;;;;125;67;41;
+35;35;Courronement du podium;non;;;;;;;;;;;
+36;36;Blocs de pilastre octogonal;dessin;14;;6;16;10;6;;85;85;57;
+37;37;?;photo;;;;;;;;;;;
+38;38;?;dessin;15;4;4;12,5;10;2,5;;78;> 77;43;
+39;39;Consoles du courronnement de la porte de la cella;dessin;14;4;3,5;9;5;4;8;;;;
+41;41a;Blocs de l'élévation des murs extérieurs;dessin;22;3;3;8;4;4;;;;;
+41;41b;Blocs de l'élévation des murs extérieurs;dessin;17;3;2;7;3;4;;;;;
+42;42;Mur du podium;photo;;;;;;;;;;;
+43;43;Bloc de corniche;non;;;;;;;;;;;
+44;44;Tous les blocs de grand appareil depuis les fondations sur le substrat.;photo;;;;;;;;;;;
+45;45;Bloc remployé dans la 10e assise;non;11;;4,5;13;7,5;5,5;;113;> 51;50;
+46;46a;Grande partie des blocs d'élévation;croquis;12;;4;16;9;7;;;;;
+46;46b;Grande partie des blocs d'élévation;croquis;17;;5,5;19;11;8;;;;;
+47;47a;Corniches des ordres en marbre du front de scène;photo;;;;;;;;;;;
+47;47b;Blocs de courant de l'élévation du mur de scène;photo;13;3,5;;14;7,5;6,5;22;;;;Dimensions d'après photo avec échelle. Plus de 200 mortaises coudées observées sur une portion de 60 x 12 m du mur de scène.
+47;47c;Blocs de courant de l'élévation du mur de scène;photo;15;3,5;;13;8,5;4,5;;;;;Dimensions d'après photo avec échelle. Sous l'extrémité du crochet, se trouve une cavité creusée dans le lit d'attente du bloc inférieur. Utilisé pour facilité le retirement du corchet ?
+47;47d;Base de colonne en marbre;photo;;;;;;;;;;;
+48;48;"Socle, 3e assise ; élévation ; corniche du couronnement ; blocs de toiture";dessin;12;3;5;9;;;;;;;
+50;50;"Blocs de la ""salle arrière""";;;;;;;;;;;;
+50bis;50bis;Blocs d'élévation;;;;;13;8;5;;;;;
+51;51;Chapiteau de pilastre;;;;;;;;;;;;
+52;52a;Bloc de grès, remployé dans le mur occidental de l'église;oui;13;3;4;10,8;8;2,8;;87;74;35.5;Bloc E2, mortaise 1. 2 mortaises sur le même bloc
+52;52b;idem;oui;13;3,5;4;13,5;8,7;4,8;;87;74;35.5;Bloc E2, mortaise 2. 2 mortaises sur le même bloc
+52;52c;Gradin (fondation), 3e assise, bloc 3A;oui;16,6;4,6;8;13;7,6;5,4;;120;79.5;?;Bloc 3A
+53;53;Presque tous les blocs (et en tout cas les architraves);non;;;;;;;;;;;
+55;55;Blocs d'élévation en grand appareil;oui;13-18;3;5;9;6;3;;;;;
+56;56;Pilastre à deux faces;dessin;;;;;;;;114;73;43.5;
+57;57;;dessin;18;3,2;3,2;14;9;5;;119;73;41.5;
+58;58;Assises d'une digue fluviale ?;photo;;;;;;;;;;;
+60;60;Murs extérieurs de la cella;oui;8,6;3,3;3,7 ?;6,5;2,7;3,8;;;;;
+64;64;Bloc errant en marbre avec relief d'Amazones;dessin;12;2,5;3,9;8,5;5,5;3;;138;37.5;59.2;
+66;66;Fondations et podium du temple;oui;16,5;;;16,5;8,5;8;25,5;;;;
+67;67;Stylobate des temples;non;;;;;;;;;;;
