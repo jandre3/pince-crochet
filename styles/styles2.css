@@ -1570,6 +1570,35 @@ select.form-control[multiple] {
 	cursor: pointer;
 }
 
+/* Filtres de la carte : le conteneur est fixé à droite de la carte et
+   empile ses deux blocs (flex en colonne). Ainsi, quelle que soit la
+   hauteur du premier bloc, le second se place juste en dessous. */
+#filtres {
+	position: fixed;
+	top: 110px;
+	right: 0;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	margin: 5px;
+	max-height: calc(100vh - 120px);  /* ne dépasse pas le bas de l'écran... */
+	overflow-y: auto;                 /* ...et défile si l'écran est trop petit */
+}
+/* Les blocs ne sont plus positionnés chacun de leur côté */
+#filtres .inputs, #filtres .inputs_2 {
+	position: static;
+	margin: 0;
+	width: 130px;
+	max-width: none;
+}
+@media (max-width: 500px) {
+	#filtres {
+		top: 268px;
+		max-height: calc(100vh - 278px);
+	}
+}
+
 /* Filtres de la carte : une case par ligne */
 .inputs label, .inputs_2 label {
 	display: block;

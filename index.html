@@ -64,12 +64,15 @@
     <div id="map"></div>
   </div>
 
-  <!-- Filtres : les cases à cocher sont créées par carte.js à partir de config.js -->
-  <div class="inputs" id="filtre-periode">
-    <h4>Filtrer par date</h4>
-  </div>
-  <div class="inputs_2" id="filtre-type">
-    <h4>Filtrer par type</h4>
+  <!-- Filtres : les cases à cocher sont créées par carte.js à partir de config.js.
+       Le conteneur « filtres » empile les deux blocs l'un sous l'autre. -->
+  <div id="filtres">
+    <div class="inputs" id="filtre-periode">
+      <h4>Filtrer par date</h4>
+    </div>
+    <div class="inputs_2" id="filtre-type">
+      <h4>Filtrer par type</h4>
+    </div>
   </div>
 
   <!-- Scripts du site (l'ordre compte : config, puis données, puis carte) -->
