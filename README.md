@@ -40,7 +40,10 @@ La carte et la page Sites se mettent à jour toutes seules.
 
 1. Ouvrir `data/sites.csv` (avec Excel, LibreOffice ou un éditeur de texte).
 2. Ajouter une ligne avec un `id` **unique** (par ex. le prochain numéro libre).
+   - `datation` : texte libre, tel qu'il figure dans la publication (ex. `40-50 apr. J.-C.`).
    - `periode` : un des codes de `PERIODES` dans `scripts/config.js` (`-150`, `-100`, `-30`, `15`, `50`, `100`, `150`, `200`, `300`), ou vide si inconnue.
+     Règle suivie : la tranche qui contient le **milieu** de la datation (40-50 apr. J.-C. → 45 → `15`) ;
+     vide si la datation est trop vague (« Haut Empire », « époque impériale ? »).
    - `type` : un des codes de `TYPES` (`temple`, `funéraire`, `spectacle`, `aqueduc`, `porte`, `autre`), ou vide si inconnu.
    - `latitude` / `longitude` : en degrés décimaux, **avec un point** (`43.8382`). Sans coordonnées, le site apparaît dans la page Sites mais pas sur la carte.
    - `bibliographie` : plusieurs références séparées par ` ; ` (espace, point-virgule, espace).
