@@ -1,163 +1,80 @@
 <!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Jérôme André">
+  <title>Inventaire des utilisations de la pince à crochet</title>
 
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="author" content="Jerome Andre">
-		<title>Inventaire des utilisations de la pince à crochet</title>
+  <!-- Bibliothèque de cartographie Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-		<!-- Load personnal CSS styles -->
-		<link rel="stylesheet" href="styles/bootstrap.css">
-		<link rel="stylesheet" href="styles/styles2.css">   
+  <!-- Extension Leaflet : regroupement des points (clusters) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 
-		<!-- Load leaflet elements -->
-		<link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A==" crossorigin=""/>
-		<script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js" integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA==" crossorigin=""></script>
-   
-		  <!-- Load Marker Cluster element -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
-    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"> </script>
+  <!-- Extension Leaflet : barre d'échelle (fichiers locaux) -->
+  <link rel="stylesheet" href="styles/L.Control.BetterScale.css">
+  <script src="scripts/L.Control.BetterScale.js"></script>
 
-		<!-- loads files for SCALE BAR -->	
-		<script src="scripts/L.Control.BetterScale.js"></script>
-		<link rel="stylesheet" href="styles/L.Control.BetterScale.css" />
-		
-		<!-- loads files for Spiderfier  -->	
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/OverlappingMarkerSpiderfier-Leaflet/0.2.6/oms.min.js"></script>
-		
-		<!-- loads files for FontAwesome  -->	
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	
+  <!-- Lecture des fichiers CSV -->
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 
-	</head>
+  <!-- Icônes (logo GitHub) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <!-- Styles du site -->
+  <link rel="stylesheet" href="styles/styles2.css">
+</head>
 
 <body>
-<h1>Inventaire des utilisations de la pince à crochet</h1>
+  <h1>Inventaire des utilisations de la pince à crochet</h1>
 
-<body>
+  <nav class="navbar navbar-default">
+    <div class="container-fluid">
+      <ul class="nav navbar-nav">
+        <li class="active"><a href="index.html">Carte</a></li>
+        <li><a href="sites.html">Sites</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="bibliography.html">Bibliographie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="navbar-nav pull-right"><a href="https://github.com/jandre3/pince-crochet" target="_blank"><i class="fa fa-lg fa-github"></i></a></li>
+      </ul>
+    </div>
+  </nav>
 
- <!-- MODAL -->
-      <div class="modal" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-dialog modal-centered">
-                <div class="modal-content">
-                    <div class="modal-header">
-                       
-                        <h4 class="modal-title" id="myModalLabel">Bienvenue sur ce site qui recense les occurences de l'utilisation de la pince à crochet dans les constructions romaines</h3>
-                    </div>
-                    <div class="modal-body">
-					Pour décourir la pince à crochet et comprendre comment fonctionne cette technique, voir l'onglet <a href="about.html" style="color:blue;">A propos</a>.
-					</br></br>
-					La <a href="index.html" style="color:blue;">carte</a> affiche les différents sites inventoriés. Les menus à droite permettent de les filtrer par date de construction ou par type de monument.
-					</br></br>L'onglet <a href="sites.html" style="color:blue;">Sites</a> liste les différents édifices répértoriés, par provinces puis par ordre alphabétique. Pour chacun sont indiqués les principales caractéristiques, les mesures des mortaises ainsi que la bibliographie complète.
-                    </br></br>
-					N'hésitez à laisser un commentaire ou à signaler un site qui nous aurait échappé... <a href="contact.html" style="color:blue;">Contact</a>
-					</div>
-                    <div class="modal-footer">
-                       <!-- <label ><input class="dont" type="checkbox" name="dismiss"> Ne plus afficher</label><br /> -->
-                        <button type="button" class="btn btn-default" data-dismiss="modal">Fermer</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-      </div>
+  <!-- Fenêtre de bienvenue (balise HTML <dialog>, ouverte par carte.js) -->
+  <dialog id="bienvenue">
+    <h2>Bienvenue</h2>
+    <p>Ce site recense les occurrences de l'utilisation de la pince à crochet dans les constructions romaines.</p>
+    <p>Pour découvrir la pince à crochet et comprendre comment fonctionne cette technique, voir l'onglet <a href="about.html">À propos</a>.</p>
+    <p>La <a href="index.html">carte</a> affiche les différents sites inventoriés. Les menus à droite permettent de les filtrer par date de construction ou par type de monument.</p>
+    <p>L'onglet <a href="sites.html">Sites</a> liste les différents édifices répertoriés, par provinces puis par ordre alphabétique. Pour chacun sont indiqués les principales caractéristiques, les mesures des mortaises ainsi que la bibliographie.</p>
+    <p>N'hésitez pas à laisser un commentaire ou à signaler un site qui nous aurait échappé : <a href="contact.html">Contact</a>.</p>
+    <div class="dialog-pied">
+      <label><input type="checkbox" id="ne-plus-afficher"> Ne plus afficher</label>
+      <button type="button" id="fermer-bienvenue">Fermer</button>
+    </div>
+  </dialog>
 
-
-
-    <!-- Fixed navbar -->
-   <nav class="navbar navbar-default">
-  <div class="container-fluid">
-    <ul class="nav navbar-nav">
-      <li class="active"><a href="index.html">Carte</a></li>
-      <li><a href="sites.html">Sites</a></li>
-	  <li><a href="about.html">A propos</a></li>
-	  <li><a href="bibliography.html">Bibliographie</a></li>
-	  <li><a href="contact.html">Contact</a></li>
-	  <li class="navbar-nav pull-right"><a href="https://github.com/jandre3/pince-crochet" target="_blank"><i class="fa fa-lg fa-github"></i></a></li>
-    </ul>
+  <!-- Carte -->
+  <div id="mapcontainer">
+    <div id="map"></div>
   </div>
-</nav> 
-	
-<!-- Carte-->
-<div id="mapcontainer">
-<div id="map"></div>
-</div>
 
-<!-- Legende et filtres-->
-<div class="inputs" id="year">
-<h4>&nbsp;Filtrer par date&nbsp;</h4>
-  <input type="checkbox" class="year" name="-150" value="-150" checked="true" style="accent-color:black;">
-  <label class="input-text" for="-150" style="line-height: 1;">&nbsp;-150 à -100</br>&nbsp;  (fer à tirer)</label>  
-    <input type="checkbox" class="year" name="-100" value="-100" checked="true" style="accent-color:red;">
-  <label class="input-text" for="-100">-100 à -30</label>  
-    <input type="checkbox" class="year" name="-30" value="-30" checked="true" style="accent-color:yellow;">
-  <label class="input-text" for="-30">-30 à 15 &nbsp; </label>  
-  <input type="checkbox" class="year" value="15" checked="true" style="accent-color:lightgreen;">
-  <label class="input-text" for="15">15 à 50 &nbsp; &nbsp;</label> 
-    <input type="checkbox" class="year" name="50" value="50" checked="true" style="accent-color:green;">
-  <label class="input-text" for="50">50 à 100 &nbsp;</label>  
-    <input type="checkbox" class="year" name="100" value="100" checked="true" style="accent-color:lightblue;">
-  <label class="input-text" for="100">100 à 150</label>  
-    <input type="checkbox" class="year" name="150" value="150" checked="true" style="accent-color:blue;">
-  <label class="input-text" for="150">150 à 200</label>  
-    <input type="checkbox" class="year" name="200" value="200" checked="true" style="accent-color:darkblue;">
-  <label class="input-text" for="200">200 à 300</label> 
-    <input type="checkbox" class="year" name="300" value="300" checked="true" style="accent-color:purple;">
-  <label class="input-text" for="300">300 et + &nbsp;&nbsp; </label> 
-  <input type="checkbox" class="year" value="0" checked="true" style="accent-color:gray;">
-  <label class="input-text" for="0">Inconnnu</label>
+  <!-- Filtres : les cases à cocher sont créées par carte.js à partir de config.js -->
+  <div class="inputs" id="filtre-periode">
+    <h4>Filtrer par date</h4>
   </div>
-  
-  <div class="inputs_2" id="event-type">
-  <h4> Filtrer par type &nbsp;</h4>
-  <input type="checkbox" class="event-type" name="temple" value="temple" checked="true">
-  <label class="input-text" for="temple">temple &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; </label>
-  <input type="checkbox" class="event-type" name="funéraire" value="funéraire" checked="true">
-  <label class="input-text" for="funéraire">funéraire &nbsp;&nbsp; </label>
-  <input type="checkbox" class="event-type" name="spectacle" value="spectacle" checked="true">
-  <label class="input-text" for="spectacle">spectacle &nbsp;&nbsp; </label>
-  <input type="checkbox" class="event-type" name="aqueduc" value="aqueduc" checked="true">
-  <label class="input-text" for="exhibition">aqueduc &nbsp;&nbsp; </label>
-  <input type="checkbox" class="event-type" name="porte" value="porte" checked="true">
-  <label class="input-text" for="porte">porte &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; </label>
-  <input type="checkbox" class="event-type" name="autre" value="autre" checked="true">
-  <label class="input-text" for="autre">autre &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; </label>
-  <input type="checkbox" class="event-type" name="inconnu" value="?" checked="true">
-  <label class="input-text" for="inconnu">inconnu &nbsp;&nbsp; &nbsp;&nbsp; </label>
-</div>
-<!-- Checkbox -->
+  <div class="inputs_2" id="filtre-type">
+    <h4>Filtrer par type</h4>
+  </div>
 
-	<!-- Load personnal Jquery and Bootstrap -->		
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
-		
-	<!-- Load personnal JavaScript !!! ne pas changer l'ordre!!!!!-->
-		<script src="scripts/index.js"></script>
-		<script src="scripts/listeSites2.js"></script>
-		
-	<script type="text/javascript">
-    $(window).on('load', function() {
-        $('#myModal').modal('show');
-    });
-</script>
-
-		<script type="text/javascript">
-      function centerModal() {
-    $(this).css('display', 'block');
-    var $dialog = $(this).find(".modal-dialog");
-    var offset = ($(window).height() - $dialog.height()) / 2;
-    // Center modal vertically in window
-    $dialog.css("margin-top", offset);
-}
-
-$('.modal').on('show.bs.modal', centerModal);
-$(window).on("resize", function () {
-    $('.modal:visible').each(centerModal);
-});
-</script>
-
+  <!-- Scripts du site (l'ordre compte : config, puis données, puis carte) -->
+  <script src="scripts/config.js"></script>
+  <script src="scripts/donnees.js"></script>
+  <script src="scripts/carte.js"></script>
 </body>
 </html>

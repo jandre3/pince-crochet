@@ -1,6 +1,5 @@
+# Copies de sauvegarde (inutiles avec git : l'historique les remplace)
+*.bak
 
-*.bak
-*.bak
-styles/styles2.css.bak
-bibliography.html.bak
-about.html.bak
+# Réglages locaux de Claude Code (prévisualisation)
+.claude/
